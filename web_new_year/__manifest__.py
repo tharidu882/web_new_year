@@ -1,6 +1,6 @@
 {
     "name": "New Year Fireworks",
-    "version": "19.0.1.1.0",
+    "version": "18.0.1.1.0",
     "category": "Web",
     "summary": "New Year fireworks and a golden glitter year over Odoo, a few times a minute, with an on / off button in the top bar.",
     "description": """
