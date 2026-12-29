@@ -1,4 +1,4 @@
-/* New Year fireworks for Odoo 19 (Iconnix).
+/* New Year fireworks for Odoo 19 (Softweb Smart Solution).
  *
  * A short show plays a few times a minute: rockets go up and burst into coloured sparks, and the
  * year appears in golden glitter (it forms, sparkles, then falls away).
